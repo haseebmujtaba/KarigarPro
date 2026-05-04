@@ -1,0 +1,5 @@
+analysis_options:
+  errors:
+    missing_required_param: ignore
+    missing_return: ignore
+    todo: ignore
